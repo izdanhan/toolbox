@@ -42,8 +42,10 @@ Kärkkäinen (170 €):
 * 🧵 [Moment 3,5 mm/30 m Paracord-köysi (6 €)](https://www.karkkainen.com/verkkokauppa/moment-3-5-mm-30-m-paracord-koysi?id=103117247)
 * 🛌 [Robens ZigZag Slumber Wide makuualusta (20 €)](https://www.karkkainen.com/verkkokauppa/robens-zigzag-slumber-wide-makuualusta)
 * 💧 [Plastex SA 1 l juomapullo (7 €)](https://www.karkkainen.com/verkkokauppa/plastex-sa-1-l-juomapullo-kentta-leili-armeija)
-* 📌 [Robens V-Stake telttakiila 6kpl 9 €](https://www.karkkainen.com/verkkokauppa/robens-v-stake-telttakiila-6kpl)
-* 📌 [Robens Guyline Alloy telttanarun pidike 6kpl 7 €](https://www.karkkainen.com/verkkokauppa/robens-guyline-alloy-telttanarun-pidike-6kpl)
+* [Mora Kansbol puukko tupella (44 €)](https://www.karkkainen.com/verkkokauppa/mora-kansbol-puukko-tupella)
+* ⛺ [DD Hammocks Tarp 3 x 3 m tarppi (60 €)](https://www.karkkainen.com/verkkokauppa/dd-hammocks-tarp-3-x-3-m-tarppi-loue?id=103060868)
+* [10 x DD Hammocks mini karabiini 9 €](https://www.karkkainen.com/verkkokauppa/dd-hammocks-mini-karabiini)
+* 🧵 [Moment 3,5 mm/30 m Paracord-köysi (6 €)](https://www.karkkainen.com/verkkokauppa/moment-3-5-mm-30-m-paracord-koysi?id=103117247)
 
 ---
 
