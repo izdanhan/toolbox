@@ -1,103 +1,54 @@
-# Hyytävä varoitus: “Kremlissä haudotaan jotain katalaa”
+Kuvassa näkyvät ortodoksijuutalaisen miehen aamurukousvarusteet: **tefillin** (rukouskotelot ja nahkahihnat) sekä **tallit** (rukoushuivi).
 
-Iltalehti 4.12.2026
+Jos käännyt ortodoksijuutalaiseksi ja Beit Din hyväksyy kääntymisen, näiden käyttö kuuluu päivittäisiin velvollisuuksiin (mitzvot). Ortodoksijuutalaisuudessa näiden käyttö koskee miehiä (13 ikävuodesta eteenpäin tai kääntymisen jälkeen).
 
-Venäjän toiminta herättää vakavia kysymyksiä siitä, mitä sillä on mielessä.
-Venäjä väittää Britannian ja Ranskan johtajien suunnittelevan Kaliningradin saartoa. ZUMAWIRE/MVPHOTOS
-Tekijän kuva
-Jari Himanen
-Eilen klo 14:26
+### 1. Välineet ja niiden nimet
 
-Venäjän viimeaikaiset ärhentelyt, uhkaukset sekä väitteet Euroopan johtajien lausunnoista ovat herättäneet huolta Kremlin juonista.
+* **Tallit (rukoushuivi):** Pään ja hartioiden yli vedetty valkoinen huivi. Huivin neljässä kulmassa on erityisellä tavalla solmitut tupsut, joita kutsutaan nimellä **tzitzit** (4. Moos. 15:38–40). Niiden tehtävä on muistuttaa kaikista Tooran 613 käskystä. Lisäksi ortodoksimiehet käyttävät päivittäin vaatteiden alla pienempää aluspaitamaista versiota (*tallit katan*), jossa on myös tzitzit-tupsut.
 
-Asiasta kirjoittaa The Wall Street Journalin ulkomaankirjeenvaihtaja Yaroslav Trofimov, joka antaa hyytävän varoituksen sosiaalisessa mediassa.
 
-– Kremlissä haudotaan jotain katalaa. Olkaa tarkkana, hän toteaa.
+* **Tefillin (rukouskotelot / "fylakteeriot"):** Mustat, kosher-eläimen nahasta valmistetut kotelot ja niihin kiinnitetyt mustat nahkahihnat (*retzuot*). Koteloiden sisällä on käsin pergamentille kirjoitetut neljä Tooran kohtaa (mm. *Shema Israel*), jotka käskevät sitomaan Jumalan sanat merkiksi käteen ja otsalle.
 
-Trofimov aloittaa muistuttamalla, kuinka Venäjän valtionmediassa julkaistiin keskiviikkona väitetty transkriptio Ranskan presidentin Emmanuel Macronin ja Britannian pääministerin Andy Burnhamin puhelinkeskustelusta.
 
-– Se on outo teksti, joka alun perin ilmaantui japanilaiselle sivustolle, hän taustoittaa.
+* **Tefillin shel yad (käsi-tefillin):** Kotelo, joka kiinnitetään hauiksen sisäsyrjälle sydämen korkeudelle, ja jonka pitkä nahkahihna kierretään tarkassa järjestyksessä kyynärvarren, kämmenen ja keskisormen ympärille (usein muodostaen hepreankieliset kirjaimet *Shin*, *Dalet* ja *Yud*, eli Jumalan nimen *Shaddai*). Oikeakätiset laittavat tämän vasempaan käteen (heikompaan käteen); vasenkätiset oikeaan käteen.
 
-– [Siinä] kaksikko väitetysti keskustelee venäläisten rodullisesta alempiarvoisuudesta sekä suunnittelee ydinsotaa ja Kaliningradin saartoa.
 
-Trofimovin mukaan tekstin japaninkielisyys on hyödyllistä, sillä täten sen ”venäjänkielistä alkuperää on vaikeampi havaita.”
+* **Tefillin shel rosh (pää-tefillin):** Otsan yläpuolelle, tarkalleen hiusrajan kohdalle (ei silmien väliin) keskelle asetettava kotelo, jossa on neljä erillistä lokeroa pergamenteille. Sen hihnat solmitaan takaraivolle ja tuodaan rinnalle.
 
-Kreml väittää, että transkriptiossa esitetty keskustelu olisi tapahtunut 16. lokakuuta tapahtuneessa puhelussa. Macronin ja Burnhamin kansliat ovat kiistäneet transkription aitouden.
 
-– Tämä on väärennös. Kaikki yhteenvedot pääministerin ja muiden maailman johtajien keskusteluista julkaistaan osoitteessa gov.uk, Downing Streetin tiedottaja toteaa.
 
-Britannian hallituksen sivulla kerrotaan, että viimeisin Britannian pääministerin puhelinkeskustelu Macronin kanssa on käyty 20. heinäkuuta eli samana päivänä, jolloin Burnham aloitti virassaan.
 
-Ranskan presidentin kanslia oli vielä tiukempi omassa lausunnossaan.
 
-– Tämä on selvästi karkea väärennös. Venäjän propagandalle ei pidä antaa julkisuutta, se toteaa.
-Höyryisiä väitteitä
+---
 
-Venäjä väittää transkription olevan aito, minkä vuoksi se on kutsunut Ranskan ja Britannian suurlähettiläät puhutteluun.
+### 2. Missä rukouksissa ja milloin niitä käytetään?
 
-Kreml on heittänyt lisää pökköä pesään väittämällä, että Ranska ja Britannia ovat halunneet Ukrainan jatkavan sotimista vuosien ajan voidakseen suunnitella ydinaseellista yhteenottoa Venäjän kanssa.
+Juutalaisuudessa on kolme päivittäistä rukoushetkeä: aamurukous (*Shacharit*), iltapäivärukous (*Mincha*) ja iltarukous (*Maariv* / *Arvit*).
 
-Asiasta uutisoiva uutistoimisto Reuters ei ole kyennyt vahvistamaan transkription aitoutta, mutta se huomauttaa Trofimovin tavoin, että se oli julkaistu nimettömästi japanin kielellä Medium-sivustolla. Kirjoituksessa ei annettu selitystä transkription alkuperälle tai sille, miksi lukijoiden tulisi pitää sitä aitona.
+* **Shacharit (aamurukous):** **Pääasiallinen käyttöaika.** Sekä *tallit* että *tefillin* puetaan päälle joka arkiaamu (sunnuntaista perjantaihin) ennen aamurukouksen alkua, kun ulkona on tarpeeksi valoisaa erottaa sininen ja valkoinen lanka toisistaan. Rukouksen päätyttyä molemmat riisutaan ja pakataan pois.
+* **Sapatti (Shabbat) ja suuret juhlapyhät (Yom Tov):**
+* **Tefillin:** **Ei käytetä lainkaan.** Sapatti ja juhlapyhät ovat itsessään "merkki" (*ot*) Jumalan ja juutalaisen kansan välillä, joten erillistä merkkiä (tefilliniä) ei tarvita.
+* **Tallit:** **Käytetään** aamurukouksessa (*Shacharit*) ja siihen liittyvässä lisärukouksessa (*Musaf*). Sapatin iltapäivärukouksessa (*Mincha*) tallitia ei yleensä käytetä, paitsi rukouksen johtaja (*shaliach tzibbur*) pukee sen.
 
-Venäjän puolustusministeriö on kaikesta huolimatta jatkanut asian puintia Telegramissa aivan kuin kyseessä olisi aito asiakirja.
 
-– Eurooppalaiset johtajat keskustelevat suunnitelmista epävakauttaa tilannetta Kaliningradin alueella, puolustusministeriö kirjoittaa Telegramissa.
+* **Tisha B'Av (temppelin tuhon paastopäivä):** Poikkeuspäivä, jolloin tefilliniä ja tallitia ei pueta aamulla surun vuoksi, vaan ne puetaan vasta iltapäivän *Mincha*-rukoukseen.
+* **Jom Kippur (suuri sovituspäivä):** Tallit pidetään päällä koko vuorokauden kaikissa rukouksissa (myös illan *Kol Nidre* -rukouksessa), mutta tefilliniä ei käytetä.
 
-Venäjän puolustusministeriö väittää, että tarkoituksena on pakottaa Venäjä tekemään eurooppalaisia hyödyttäviä myönnytyksiä Ukrainan sodan ratkaisemiseksi. Sen mukaan Britannialla ja Ranskalla on keskeinen rooli suunnitelman toteuttamisessa, mutta uusi Euroopan maiden ”koalitio” osallistuu Venäjän kohtaamiseen Itämerellä.
+---
 
-Telegramissa julkaistu puolustusministeriön viesti on suhteellisen höyryistä luettavaa.
+### 3. Käytännön järjestys ja etiketti (Aamurukous)
 
-– Marraskuussa Kiovassa sovittiin yhteisistä suunnitelmista Kaliningradin alueen saartamiseksi vuoden 2027 alkuun mennessä väitetysti ukrainalaisia lennokkeja ja meridrooneja käyttäen, viestissä väitetään.
+Ortodoksijuutalaisuudessa pukemisjärjestys on tarkka (*Tadir ve-she'eino tadir, tadir kodem* – se, mitä käytetään useammin, puetaan ensin). Koska tallitia käytetään myös sapattina (eli useammin kuin tefilliniä), järjestys on aina seuraava:
 
-– Lontoossa uskotaan, että tämä askel luo edellytykset Kaliningradin alueen irrottamiselle Venäjän federaatiosta.
+1. **Tallit päälle:** Tarkistetaan *tzitzit*-tupsujen solmut ja langat (etteivät ole katkenneet), lausutaan siunaus (*"...asher kid'shanu b'mitzvotav v'tzivanu l'hitatef ba-tzitzit"*), ja kääriydytään huiviin. Kuvassa näkyvä tapa vetää huivi hupuksi pään yli on yleinen erityisesti keskittymisen (*kavanah*) lisäämiseksi ja ulkopuolisten häiriötekijöiden sulkemiseksi pois rukouksen aikana.
 
-Venäjän puolustusministeriö katsoo saaneensa ”suoran vahvistuksen” näiden aikeiden todenperäisyydestä marraskuussa, kun Ukrainan droonit hyökkäsivät venäläistä rahtialusta vastaan Suomenlahdella.
 
-Juttu jatkuu faktalaatikon jälkeen.
-Venäjän propaganda
+2. **Tefillin shel yad (käsi):** Asetetaan kotelo hauikselle, lausutaan siunaus (*"...l'haniach tefillin"*), ja kierretään hihna 7 kertaa kyynärvarren ympäri. Tässä vaiheessa hihnaa ei vielä kierretä kämmenen ja sormien ympärille.
+3. **Tefillin shel rosh (pää):** Heti käsi-tefillinin jälkeen, **puhumatta sanaakaan välissä**, asetetaan pää-tefillin hiusrajalle (ashkenazi-perinteessä, jota Helsingin seurakunta pääasiassa noudattaa, ei lausuta toista siunausta ellei välissä ole puhuttu).
+4. **Sormien sidonta:** Lopuksi käsi-tefillinin loppuosa kierretään kämmenen ja keskisormen ympärille samalla kun lausutaan Hoosean kirjan jakeet (*"Ve'erastich li le'olam..."* – "Minä kihlaan sinut itselleni ikuisiksi ajoiksi...").
+5. **Riisuminen:** Rukouksen loputtua järjestys on päinvastainen: ensin sormet, sitten pää-tefillin, sitten käsi-tefillin ja viimeisenä tallit. Tefillin riisutaan seisten.
 
-    Venäjän hallinto hyödyntää laajasti propagandaa tavoitteidensa edistämiseksi. Valtiollinen propaganda läpäisee koko venäläisen yhteiskunnan. Virallisen linjan kritisoinnista rangaistaan.
-    Propagandan keinoja ovat negatiivinen uutisointi, faktojen valikointi ja kehystys, perättömät väitteet sekä trollaus. Synkimmillään propaganda on suoraa uhkailua esimerkiksi ydinaseiden käyttämisellä.
-    Median toiminta Venäjällä on hyvin kontrolloitua. Propagandaa levittävät valtamediat ovat käytännössä Kremlin käskyvallassa. Länsimaisten medioiden käyttöä ja venäläisten liikkumista lännessä on rajoitettu voimakkaasti.
-    Disinformaation ja misinformaation levittäminen kiihtyy sota-aikana. Ukrainan hyökkäyssodan aikana Venäjän pyrkimyksenä on oikeuttaa hyökkäystään sekä murentaa lännen tukea Ukrainalle. Ukraina on Venäjän narratiivissa "äärioikeiston johtama", "korruptoitunut" valtio.
-    Venäjän propaganda Suomesta on lisääntynyt sen jälkeen, kun Suomi liittyi sotilasliitto Natoon Venäjän hyökättyä Ukrainaan. Tyypillisissä väitteissä luodaan kuvaa Suomesta "fasistisena" ja "Venäjä-vihamielisenä" valtiona. Levittämällä huolta sodan eskaloitumisen riskeistä Venäjä haluaa horjuttaa Suomen sitoutumista Ukrainan tukemiseen.
-    Iltalehti uutisoi Venäjän propagandasta, koska ilmiö koskettaa läheisesti myös Suomea ja suomalaisia.
+### 4. Konteksti Helsingin juutalaisessa seurakunnassa
 
-Lue lisää:
-
-Venäjä ärsyyntyi Alexander Stubbista
-
-Selvä muutos Venäjän Suomi-puheissa – Tästä se kertoo
-
-Kun Venäjä mustamaalaa Suomea, esiin kaivetaan aina yksi valokuva – "Tarkoituksena oikeuttaa tulevaisuuden toimia"
-
-Asiantuntijat: Näin Venäjän propaganda leviää – ”Vain jäävuoren huippu”
-
-Neljä suomalaismediaa kiellettiin Venäjällä
-
-Venäjällä vainottu ”ulkomainen agentti” paljastaa: Tällaisia ihmisiä Putin pelkää
-Epätavallista
-
-Trofimovin mukaan Kremlin ja Venäjän puolustusministeriön ärhentelyt poikkeavat tavallisesta. Juuri tähän hän viittaa sosiaalisessa mediassa julkaistun viestinsä aloituksella, jossa hän kertoo Kremlin hautovan jotain katalaa.
-
-Trofimov huomauttaa, että ”jyrkkien ja uhkaavien” lausuntojen lomassa Kreml ja Venäjän puolustusministeriö ovat pitäytyneet tiukasti kannassaan, että transkriptio on aito.
-
-Samalla ne ovat korostaneet aikeita puolustaa Kaliningradia.
-
-– Tämä ei ole aivan tavallista sapelinkalistelua, hän kommentoi.
-
-Trofimovin julkaisu sosiaalisessa mediassa on herättänyt monien huomion.
-
-Esimerkiksi Britannian ilmavoimien operaatioista vastaavan varakomentajan paikalta eläkkeelle 36 vuoden uran jälkeen jäänyt Greg Bagwell arvioi, mihin Venäjä saattaa pyrkiä.
-
-– Jos Venäjä tekisi jotain Natoa vastaan Itämeren alueella, se aloittaisi lavastetulla sodan syyllä – kuten tällä – oikeuttaakseen toimensa, aivan kuten se teki Ukrainassa, hän kirjoittaa sosiaalisessa mediassa.
-
-– Se on niin ennalta-arvattavaa, että se olisi naurettavaa, ellei asia olisi niin vakava.
-
-Myös venäläistaustainen toimittaja Julia Ioffe katsoo Kremlin lietsovan paniikkia väitteillä Ranskan ja Britannian suunnitelmista.
-
-– Se luo tekosyytä, mutta mitä varten? hän kysyy.
-
-Venäjää ja maan mediaa tiiviisti seuraava Julia Davis uskoo, että Venäjä kokee ajan valuvan pikkuhiljaa loppuun.
-
-– Heillä on kiire, koska he uskovat, ettei Trump auta Eurooppaa, hän sanoo.
+* **Perinne (Nusach):** Helsingin juutalainen seurakunta noudattaa ortodoksista **ashkenazi**-perinnettä (Itä- ja Keski-Euroopan juutalainen traditio). Tämä näkyy käytännössä esimerkiksi siinä, että naimattomat miehet eivät ashkenazi-perinteessä usein käytä isoa tallitia ennen naimisiinmenoa (vaikka monissa yhteisöissä ja erityisesti kääntyneiden kohdalla käytännöt voivat vaihdella – rabbi ohjeistaa tässä), kun taas tefilliniä käytetään heti. Sefardiperinteessä tallitia käyttävät kaikki miehet 13-vuotiaasta alkaen.
+* **Kustannukset ja hankinta:** Kosher-tasoiset, käsin kirjoitetut tefillinit ovat arvokkaita (yleensä 400–800 € ja ylöspäin riippuen kirjurin (*sofer*) työn laadusta ja nahan kestävyydestä). Ne hankitaan valvotulta *soferilta* tai luotettavasta judaica-liikkeestä (esim. Israelista tai Euroopan suuremmista keskuksista seurakunnan rabbin kautta). Kääntymisprosessin loppuvaiheessa seurakunnan rabbi tai opettaja opettaa käytännön sitomisen ja siunaukset kädestä pitäen.
